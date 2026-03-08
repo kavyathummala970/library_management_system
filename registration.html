@@ -1,0 +1,69 @@
+<!doctype html>
+<html>
+<head>
+<title>register</title>
+</head>
+<body bgcolor="skyblue">
+<h3 style="color:green" align="center">Registraion form</h3>
+ <center>
+ <form>
+ <table style="background-image:url('');color:red;background-size:cover" frame="box">
+ <tr>
+  <td><label for="participantname">Participant name:</label></td>
+  <td><input type="text" name="firstname" placeholder="firstname">
+  <input type="text" name="lastname" placeholder="lastname" required></td>
+ </tr>
+ <tr>
+  <td><label for="age">Age:</label></td>
+  <td><input type="text" name="age" maxlength="5"></td>
+ </tr>
+ <tr>
+  <td><label for="course">course:</label></td>
+  <td><select name="course" id="course">
+   <option value="cse">CSE</option>
+   <option value="ece">ECE</option>
+   <option value="eee">EEE</option>
+
+  </select></td>
+ </tr>
+ <tr>
+  <td rowspan="3"><label for="gender">Gender:</label></td>
+  <td><input type="radio" name="gender" value="on">male</td>
+ </tr>
+ <tr>
+  <td><input type="radio" name="gender" value="on">female</td>
+ </tr>
+ <tr>
+  <td><input type="radio" name="gender" value="on">other</td>
+ </tr>
+ <tr>
+  <td><label for="parentdetails">Parent details:</label></td>
+  <td><input type="text" name="fathername" placeholder="fathername">
+  <input type="text" name="moathername" placeholder="mothername"></td>
+ </tr>
+ <tr>
+  <td><label for="phonenumber" >Phone number:</label></td>
+  <td><select name="countrycode" id="phonenumber">
+   <option value="+91">+91</option>
+   <option value="+1">+1</option>
+   <option value="+2">+2</option>
+   <option value="+55">+55</option>
+  </select>
+  <input type="text" name="phonenumber" placeholder="enter number"></td>
+ 
+ <tr>
+  <td><label for="emailid">Emailid:</label></td>
+  <td><input type="email" name="email"></td>
+ </tr>
+ <tr>
+  <td><label for="suggestions">Suggestion</label></td>
+  <td><textarea rows="3" cols="30" name="suggestion" id="suggestion"></textarea></td>
+ </tr>
+ <tr>
+  <td align="center" ><input type="submit"value="submit" style="background-color:green"></td>
+  <td align="center"><input style="background-color:green" type="reset"></td>
+ </tr>
+ </form>
+ </center>
+</body>
+</html>
